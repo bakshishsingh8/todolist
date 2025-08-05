@@ -1,0 +1,195 @@
+* {
+  margin: 0;
+  font-family: cursive;
+  overflow-y: hidden;
+}
+
+/* Container */
+.first-container {
+  font-size: 23px;
+  max-width: 950px;
+  margin: 10px auto;
+  background-color: #f2f6ff; /* Soft blue background */
+  border-radius: 20px;
+  box-shadow: rgba(0, 0, 0, 0.1) 0px 8px 24px;
+  min-height: 200px;
+}
+
+/* Header */
+.first-container h2 {
+  text-align: center;
+  padding: 15px;
+  background-color: #4a90e2; /* Vibrant blue */
+  color: white;
+  border-top-left-radius: 20px;
+  border-top-right-radius: 20px;
+}
+
+/* Input Container */
+.input-wrapper {
+  margin: 20px auto;
+  position: relative;
+  width: 90%;
+  max-width: 600px;
+}
+
+/* Input Field */
+.input-with-button {
+  width: 100%;
+  padding: 10px 80px 10px 62px;
+  font-size: 19px;
+  background-color: white;
+  border-radius: 9px;
+  border: 2px solid #4a90e2;
+  box-sizing: border-box;
+}
+
+/* Add Button (inside input) */
+.inside-button {
+  position: absolute;
+  right: 8px;
+  /* top: 50%;
+  transform: translateY(-50%); */
+  width: 46px;
+  height: 40px;
+  font-size: 25px;
+  border: none;
+  margin-top: 4.5px;
+  background-color: #ffffff;
+  color: white;
+  cursor: pointer;
+  border-radius: 50%;
+  transition: background-color 0.3s, transform 0.3s;
+}
+
+.inside-button:hover {
+  background-color: #b3d4e9; /* Light green on hover */
+  transform: scale(1.1);
+}
+
+/* Prefix Button (optional) */
+.prefix-button {
+  position: absolute;
+  left: 8px;
+  /* top: 50%;
+  transform: translateY(-50%); */
+  width: 40px;
+  height: 30px;
+  font-size: 25px;
+  margin-top: 4.5px;
+  border: none;
+  background-color: white;
+  cursor: pointer;
+  border-radius: 9px;
+  transition: background-color 0.3s, transform 0.3s;
+}
+
+.prefix-button:hover {
+  background-color: #d2e2d4;
+  transform: scale(1.1);
+}
+
+/* Task List */
+.unorderlist {
+  max-height: 400px;
+  margin: 20px auto;
+  overflow-y: auto;
+  scrollbar-width: none;
+  scrollbar-color: #4a90e2 transparent;
+  padding: 0 10px;
+   overflow: auto;
+  -ms-overflow-style: none;  
+}
+
+.unorderlist::-webkit-scrollbar {
+  width: 8px;
+}
+
+.unorderlist::-webkit-scrollbar-thumb {
+  background-color: #4a90e2;
+  border-radius: 4px;
+}
+
+/* Each Task */
+.list {
+  border: 1px solid #ccc;
+  margin: 10px auto;
+  display: flex;
+  align-items: center;
+  font-size: 20px;
+  border-radius: 10px;
+  background-color: #ffffff;
+  max-width: 750px;
+  padding: 10px;
+  box-shadow: rgba(0, 0, 0, 0.05) 0px 2px 4px;
+}
+
+/* Checkbox */
+.checkbox-container {
+  margin-right: 10px;
+  cursor: pointer;
+}
+
+/* Clear All Button */
+.clear-all {
+  margin: 20px auto;
+  width: 150px;
+  text-align: center;
+  padding: 10px;
+  font-size: 16px;
+  border-radius: 9px;
+  border: none;
+  background-color: #e74c3c; /* Red */
+  color: white;
+  cursor: pointer;
+  transition: background-color 0.3s, transform 0.3s;
+  margin-left: 88px;
+}
+
+.clear-all:hover {
+  background-color: #8f2519; /* Darker red on hover */
+  transform: translateY(-3px);
+}
+
+/* Delete Button */
+.delete {
+  margin: 10px auto;
+  width: 200px;
+  text-align: center;
+  padding: 10px;
+  font-size: 16px;
+  border-radius: 9px;
+  border: none;
+  background-color: #e74c3c;
+  color: white;
+  cursor: pointer;
+margin-left: 91px;
+  transition: background-color 0.3s, transform 0.3s;
+}
+
+.delete:hover {
+  background-color: #8f2519;
+  transform: translateY(-3px);
+}
+
+/* Checkbox Hover */
+.checkbox-container:hover {
+  transform: scale(1.1);
+}
+
+.button2{
+  height: 30px;
+  cursor: pointer;
+  border-radius: 6px;
+}
+.button2:hover{
+   transform: scale(1.1);
+}
+
+span{
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  cursor: pointer;
+  flex-grow: 1;
+}
